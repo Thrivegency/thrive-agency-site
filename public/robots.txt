@@ -1,0 +1,9 @@
+# Robots.txt for Thrive Agency
+User-agent: *
+Allow: /
+
+# Disallow admin routes
+Disallow: /#admin
+
+# Sitemap
+Sitemap: https://thriveagency.se/sitemap.xml
